@@ -1,0 +1,7 @@
+{
+  "name": "SecureWrap - Content Security Year in Review",
+  "description": "A high-end, interactive 'Wrapped' experience for cybersecurity customers, visualizing threat protection, system performance, and AI-driven security insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
